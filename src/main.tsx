@@ -1,3 +1,7 @@
+import '@fontsource-variable/jetbrains-mono'
+import '@fontsource-variable/manrope'
+import '@fontsource-variable/syne'
+import 'lenis/dist/lenis.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
